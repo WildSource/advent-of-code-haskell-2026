@@ -13,7 +13,9 @@ main = do
 
   let numberCounts = countOccurences uniqueNumbers numbers
 
-  let topNumberCounts = take 3 (reverse $ sort numberCounts)
+  -- Part 1 (reverse $ sort numberCounts)
+  -- Part 2 take 3 $ sort numberCounts
+  let topNumberCounts = take 3 $ sort numberCounts
 
   -- Extract number from NumCount type
   let topNumbers =
