@@ -1,4 +1,4 @@
-module AdventOfCode.DayOne where
+module AoC.DayOne where
 
 import qualified Data.Set as Set
 import Data.List (sort)

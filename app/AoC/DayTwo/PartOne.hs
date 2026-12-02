@@ -1,5 +1,5 @@
 {-# LANGUAGE PostfixOperators #-}
-module AdventOfCode.DayTwo where
+module AoC.DayTwo.PartOne where
 
 main :: IO ()
 main = do
@@ -35,5 +35,3 @@ move instruction road' =
 road :: String
 road = cycle "roygbv"
 
-finiteRoad :: String
-finiteRoad = "roygbvroygbvroygbvroygbvroygbvroygbvroygbvroygbvroygbvroygbvroygbv"

@@ -1,8 +1,9 @@
 module Main (main) where
 
-import qualified AdventOfCode.DayOne as DayOne
-import qualified AdventOfCode.DayTwo as DayTwo
+-- import qualified AoC.DayOne as DayOne
+-- import qualified AoC.DayTwo.PartOne as DayTwoPartOne
+import qualified AoC.DayTwo.PartTwo as DayTwoPartTwo
 
 main :: IO ()
-main = DayTwo.main
+main = DayTwoPartTwo.run
 
