@@ -1,8 +1,8 @@
 {-# LANGUAGE PostfixOperators #-}
 module AoC.DayTwo.PartOne where
 
-main :: IO ()
-main = do
+run :: IO ()
+run = do
   robotProgram <- readFile "inputs/DayTwo"
 
   -- So that travel can actually terminate

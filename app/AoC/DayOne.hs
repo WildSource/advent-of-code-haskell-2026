@@ -3,8 +3,8 @@ module AoC.DayOne where
 import qualified Data.Set as Set
 import Data.List (sort)
 
-main :: IO ()
-main = do
+run :: IO ()
+run = do
   fileInput <- readFile "inputs/DayOne"
   
   let numbers = map read (lines fileInput) :: [Int]

@@ -78,7 +78,8 @@ executable advent-of-code-haskell2026
     other-modules:    AoC.DayOne,
                       AoC.DayTwo.PartOne,
                       AoC.DayTwo.PartTwo,
-                      AoC.DayThree.PartOne                         
+                      AoC.DayThree.PartOne,
+                      AoC.DayThree.PartTwo                        
         
 
     -- LANGUAGE extensions used by modules in this package.
